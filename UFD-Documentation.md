@@ -1,5 +1,7 @@
-h1# UFPA Face Detection for Octave / Matlab
+# UFPA Face Detection for Octave / Matlab: Documentação do Código
 
-h2# Documentação do Código
+## Organização das funções / scripts principais
 
 A função principal... bla bla bla
+
+## Como as features são representadas
