@@ -2,8 +2,12 @@ Aqui podem editar livremente. Mais de uma pessoa pode ficar responsável por um 
 
 Atual atribuição de código a voluntários:
 
-1. ufd_detect.m - Cleverson 
-2. ufd_multiScaleDetection.m - Lidia
+1. ufd_convertXML.m - ??
+2. ufd_detect.m - Cleverson 
+3. ufd_integralImage.m - ??
+4. ufd_multiScaleDetection.m - Lidia
+5. ufd_readHaar.m - ??
+6. ... - ???
 
 h1# Documentação do Código
 
