@@ -17,4 +17,3 @@ Exemplo:
 
 1. Fulano - BOM (pois só me inscreveria se pudesse, mas não participei)
 2. Sicrano - EXC (pois me inscreveria se pudesse, e acabei até participando com educação, entusiasmo e competência)
-3.
