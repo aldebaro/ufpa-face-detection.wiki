@@ -15,7 +15,7 @@ Aqui podem editar livremente. Mais de uma pessoa pode ficar responsável por um 
 Liste aqui seu nome no caso de você ter se candidatado a participar na aula de 12/fev/2016. Informe também se respondeu a perguntas e participou efetivamente, indicando a nota que você se dá (REG, BOM ou EXC).
 
 1. Leonardo Ribeiro Alves Ferreira - BOM (pois me inscrevi, mas não participei) 
-2. Bruno Ricardo Scherer EXC (pois me inscreveria se pudesse, e acabei até participando com educação, entusiasmo e competência)
+2. Bruno Ricardo Scherer BOM (pois só me inscreveria se pudesse, mas não participei)
 
 Exemplo:
 
