@@ -16,6 +16,7 @@ Liste aqui seu nome no caso de você ter se candidatado a participar na aula de 
 
 1. Leonardo Ribeiro Alves Ferreira - BOM (pois me inscrevi, mas não participei) 
 2. Bruno Ricardo Scherer EXC (pois me inscreveria se pudesse, e acabei até participando com educação, entusiasmo e competência)
+
 Exemplo:
 
 1. Fulano - BOM (pois só me inscreveria se pudesse, mas não participei)
