@@ -13,6 +13,7 @@ Aqui podem editar livremente. Mais de uma pessoa pode ficar responsável por um 
 # Quem se candidatou a participar na aula de 12/fev/2016 ?
 
 Liste aqui seu nome no caso de você ter se candidatado a participar na aula de 12/fev/2016. Informe também se respondeu a perguntas e participou efetivamente, indicando a nota que você se dá (REG, BOM ou EXC).
+
 1. Leonardo Ribeiro Alves Ferreira - BOM (pois me inscrevi, mas não participei) 
 
 Exemplo:
