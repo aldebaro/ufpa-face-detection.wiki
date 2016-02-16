@@ -19,7 +19,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td>2.</td><td> <i> jamellyf </i>     </td><td> Jamelly Freitas Ferreira </td>
 </tr>
 <tr>
-<td>3.</td><td> <i>  </i>     </td><td>  </td>
+<td>3.</td><td> <i>  </i>  felipebastosb   </td><td> Felipe Henrique Bastos e Bastos </td>
 </tr>
 
 </table>
