@@ -17,7 +17,7 @@ Aqui podem editar livremente. Mais de uma pessoa pode ficar responsável por um 
 <td>2.</td><td>       </td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
 </tr>
 <tr>
-<td>3.</td><td>       </td><td>  ufd_integralImage.m </td><td>          </td>
+<td>3.</td><td>       </td><td>  ufd_integralImage.m </td><td>  Felipe Bastos        </td>
 </tr>
 <tr>
 <td> 4.</td> <td>       </td> <td>  ufd_multiScaleDetection.m </td> <td>  Lidia </td> 
