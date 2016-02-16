@@ -43,7 +43,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td>2.</td><td>       </td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
 </tr>
 <tr>
-<td>3.</td><td>       </td><td>  ufd_integralImage.m </td><td>  Felipe Bastos        </td>
+<td>3.</td><td>       </td><td>  ufd_integralImage.m </td><td>  Felipe Bastos , Jamelly Freitas       </td>
 </tr>
 <tr>
 <td> 4.</td> <td>       </td> <td>  ufd_multiScaleDetection.m </td> <td>  Lidia </td> 
