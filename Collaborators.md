@@ -68,6 +68,7 @@ Liste aqui seu nome no caso de você ter se candidatado a participar na aula de 
 
 1. Leonardo Ribeiro Alves Ferreira - BOM (pois me inscrevi, mas não participei)
 2. Paulo Alberto Nogueira Figueiro - BOM (pois me inscrevi, mas não participei) 
+2. Lucas de Sousa Pacheco - BOM (pois me inscrevi, mas não participei)
 
 Exemplo:
 
