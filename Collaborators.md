@@ -3,7 +3,7 @@
 Aqui podem editar livremente. Mais de uma pessoa pode ficar responsável por um código. Importante: busquem documentar tudo direitinho. Por exemplo, o nome "ufd_detect.m" talvez tenha que mudar. A documentação pode ser colocada aqui nesta página Wiki, em português ou inglês.
 
 1. ufd_convertXML.m - Bruno
-2. ufd_detect.m - Cleverson 
+2. ufd_detect.m - Cleverson, Derian
 3. ufd_integralImage.m - ??
 4. ufd_multiScaleDetection.m - Lidia
 5. ufd_readHaar.m - ??
