@@ -2,6 +2,29 @@
 
 Aqui podem editar livremente. Mais de uma pessoa pode ficar responsável por um código. Importante: busquem documentar tudo direitinho. Por exemplo, o nome "ufd_detect.m" talvez tenha que mudar. A documentação pode ser colocada aqui nesta página Wiki, em português ou inglês.
 
+
+### About The Collaborators
+
+To facilitate the Collaborators identification insert here your Github nick and your full name. 
+
+<html>
+<table>
+<tr>
+<td> <b> Number</b>   </td><td> <b> GitHub Nick </b>   </td><td>  <b> Full Name</b>  </td>
+</tr>
+<tr>
+<td>1.</td><td> <i> albertklik </i>     </td><td> Paulo Alberto Nogueira Figueiro </td>
+</tr>
+<tr>
+<td>2.</td><td> <i>  </i>     </td><td>  </td>
+</tr>
+
+</table>
+</html>
+
+
+
+
 ### Function list:
 
 
@@ -26,7 +49,7 @@ Aqui podem editar livremente. Mais de uma pessoa pode ficar responsável por um 
 <td> 5. </td> <td> </td><td> ufd_readHaar.m </td><td> </td>
 </tr>
 <tr>
-<td>6.</td><td>  </td><td> ufd_showBoundingBoxes.m </td><td> Leonardo </td>
+<td>6.</td><td>  </td><td> ufd_showBoundingBoxes.m </td><td> Leonardo, Paulo Alberto Nogueira Figueiro </td>
 </tr>
 <tr>
 <td>7. </td><td> </td><td>   </td><td>  </td>
