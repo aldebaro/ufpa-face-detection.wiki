@@ -48,7 +48,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td>2.</td><td><i>Detects objects using a fixed scale through a Haar cascade </i></td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
 </tr>
 <tr>
-<td>3.</td><td>       </td><td>  ufd_integralImage.m </td><td>  Felipe Bastos , Jamelly Freitas, Marcos Ferreira       </td>
+<td>3.</td><td>Expects a gray-scale image and returns its integral image</td><td>  ufd_integralImage.m </td><td>  Felipe Bastos , Jamelly Freitas, Marcos Ferreira       </td>
 </tr>
 <tr>
 <td> 4.</td> <td>       </td> <td>  ufd_multiScaleDetection.m </td> <td>  Lidia </td> 
