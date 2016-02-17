@@ -24,6 +24,9 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <tr>
 <td>4.</td><td> <i>  </i>  merkkp   </td><td> Marcos Paulo Ferreira da Silva </td>
 </tr>
+<tr>
+<td>5.</td><td> <i>  </i>  cleversonahum   </td><td> Cleverson Veloso Nahum </td>
+</tr>
 </table>
 </html>
 
@@ -42,7 +45,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td>1.</td><td> <i>insert here a brief description of the function </i>     </td><td> ufd_convertXML.m </td><td> Bruno Ricardo </td>
 </tr>
 <tr>
-<td>2.</td><td>       </td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
+<td>2.</td><td><i>Detects objects using a fixed scale through a Haar cascade </i></td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
 </tr>
 <tr>
 <td>3.</td><td>       </td><td>  ufd_integralImage.m </td><td>  Felipe Bastos , Jamelly Freitas       </td>
