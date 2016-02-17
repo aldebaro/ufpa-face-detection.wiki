@@ -57,7 +57,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td> 5. </td> <td> </td><td> ufd_readHaar.m </td><td> </td>
 </tr>
 <tr>
-<td>6.</td><td>  </td><td> ufd_showBoundingBoxes.m </td><td> Leonardo, Paulo Alberto Nogueira Figueiro </td>
+<td>6.</td><td>  </td><td> ufd_showBoundingBoxes.m </td><td> Leonardo, Paulo Alberto Nogueira Figueiro, Lucas Sid </td>
 </tr>
 <tr>
 <td>7. </td><td> </td><td>   </td><td>  </td>
