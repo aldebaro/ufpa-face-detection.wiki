@@ -44,13 +44,13 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td> <b> Number</b>   </td><td> <b> Brief Description</b>   </td><td>  <b> Function name</b>  </td><td>   <b> Volunteer Student Name </b>(full name) </Td>
 </tr>
 <tr>
-<td>1.</td><td> <i>insert here a brief description of the function </i>     </td><td> ufd_convertXML.m </td><td> Bruno Ricardo, Marcos Ferreira </td>
+<td>1.</td><td> <i>Expects a cascade classfier in XML from OpenCV and it converts to a matlab/octave structure with the same information </i>     </td><td> ufd_convertXML.m </td><td> Bruno Ricardo, Marcos Ferreira </td>
 </tr>
 <tr>
 <td>2.</td><td><i>Detects objects using a fixed scale through a Haar cascade </i></td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
 </tr>
 <tr>
-<td>3.</td><td>Expects a gray-scale image and returns its integral image</td><td>  ufd_integralImage.m </td><td>  Felipe Bastos , Jamelly Freitas, Marcos Ferreira       </td>
+<td>3.</td><td><i>Expects a gray-scale image and returns its integral image</i></td><td>  ufd_integralImage.m </td><td>  Felipe Bastos , Jamelly Freitas, Marcos Ferreira       </td>
 </tr>
 <tr>
 <td> 4.</td> <td>       </td> <td>  ufd_multiScaleDetection.m </td> <td>  Lidia </td> 
