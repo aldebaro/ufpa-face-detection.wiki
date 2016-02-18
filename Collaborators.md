@@ -29,6 +29,8 @@ To facilitate the Collaborators identification insert here your Github nick and 
 </tr>
 <td>6.</td><td> <i>  </i>  lucassid   </td><td> Lucas de Sousa Pacheco </td>
 </tr>
+<td>7.</td><td> <i>  </i>  deivisonmacone   </td><td> Deivison Marcone Ramos de Leão </td>
+</tr>
 </table>
 </html>
 
