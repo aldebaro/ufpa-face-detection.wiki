@@ -44,7 +44,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td> <b> Number</b>   </td><td> <b> Brief Description</b>   </td><td>  <b> Function name</b>  </td><td>   <b> Volunteer Student Name </b>(full name) </Td>
 </tr>
 <tr>
-<td>1.</td><td> <i>insert here a brief description of the function </i>     </td><td> ufd_convertXML.m </td><td> Bruno Ricardo </td>
+<td>1.</td><td> <i>insert here a brief description of the function </i>     </td><td> ufd_convertXML.m </td><td> Bruno Ricardo, Marcos Ferreira </td>
 </tr>
 <tr>
 <td>2.</td><td><i>Detects objects using a fixed scale through a Haar cascade </i></td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
