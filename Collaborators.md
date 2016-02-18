@@ -54,10 +54,10 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td> 4.</td> <td>       </td> <td>  ufd_multiScaleDetection.m </td> <td>  Lidia </td> 
 </tr>
 <tr>
-<td> 5. </td> <td> </td><td> ufd_readHaar.m </td><td>Lucas Sid </td>
+<td> 5. </td> <td> </td><td> ufd_readHaar.m </td><td>Lucas Pacheco </td>
 </tr>
 <tr>
-<td>6.</td><td>  </td><td> ufd_showBoundingBoxes.m </td><td> Leonardo, Paulo Alberto Nogueira Figueiro, Lucas Sid </td>
+<td>6.</td><td>  </td><td> ufd_showBoundingBoxes.m </td><td> Leonardo, Paulo Alberto Nogueira Figueiro, Lucas Pacheco </td>
 </tr>
 <tr>
 <td>7. </td><td> </td><td>   </td><td>  </td>
