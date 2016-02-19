@@ -50,7 +50,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td>1.</td><td> <i>Expects a cascade classfier in XML from OpenCV and it converts to a matlab/octave structure with the same information </i>     </td><td> ufd_convertXML.m </td><td> Bruno Ricardo, Marcos Ferreira </td>
 </tr>
 <tr>
-<td>2.</td><td><i>Detects objects using a fixed scale through a Haar cascade </i></td><td> ufd_detect.m </td><td> Cleverson, Derian </td>
+<td>2.</td><td><i>Detects objects using a fixed scale through a Haar cascade </i></td><td> ufd_detectSingleScale.m </td><td> Cleverson, Derian </td>
 </tr>
 <tr>
 <td>3.</td><td><i>Expects a gray-scale image and returns its integral image</i></td><td>  ufd_integralImage.m </td><td>  Felipe Bastos , Jamelly Freitas, Marcos Ferreira       </td>
@@ -65,7 +65,7 @@ To facilitate the Collaborators identification insert here your Github nick and 
 <td>6.</td><td>  </td><td> ufd_showBoundingBoxes.m </td><td> Leonardo, Paulo Alberto Nogueira Figueiro, Lucas Pacheco </td>
 </tr>
 <tr>
-<td>7. </td><td> </td><td>   </td><td>  </td>
+<td>7. </td><td> <i>Performs object detection for one tree classifier.</i> </td><td> ufd_treeDetect </td><td> Cleverson Nahum </td>
 </tr>
 
 </table>
